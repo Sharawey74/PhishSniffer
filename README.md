@@ -10,6 +10,16 @@ An advanced machine learning-based web application for detecting and analyzing p
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat-square)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen?style=flat-square)](README.md)
 
+## 🌐 Live Demo — Deployed on Streamlit Cloud
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://phishsniffer.streamlit.app/)
+
+> ✅ **The app is live and fully deployed on Streamlit Cloud.**  
+> No installation required — try it directly in your browser:  
+> 🔗 **[https://phishsniffer.streamlit.app/](https://phishsniffer.streamlit.app/)**
+
+---
+
 ## 📊 Quick Stats
 
 - **🎯 Accuracy**: >95% on production datasets
@@ -500,7 +510,6 @@ python -m pytest tests/test_preprocessing.py -v
 
 ### 🛡️ Compliance & Best Practices
 
-
 #### Recommended Usage
 - **Internal Networks Only**: Restrict to trusted environments
 - **Regular Updates**: Keep dependencies current
@@ -706,4 +715,4 @@ Computer Science
 ---
 
 *Last Updated: August 2025*  
-*Version: 2.0.0*  
+*Version: 2.0.0*
