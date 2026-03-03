@@ -10,7 +10,7 @@ An advanced machine learning-based web application for detecting and analyzing p
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat-square)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen?style=flat-square)](README.md)
 
-## 🌐 Live Demo — Deployed on Streamlit Cloud
+## 🌐 Live App — Deployed on Streamlit Cloud
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://phishsniffer.streamlit.app/)
 
@@ -705,14 +705,6 @@ This tool may be used for:
 - **GitHub Repository**: [https://github.com/Sharawey74/PhishSniffer](https://github.com/Sharawey74/PhishSniffer)
 - **Documentation**: [Project Wiki](https://github.com/Sharawey74/PhishSniffer/wiki)
 - **Issue Tracker**: [Bug Reports](https://github.com/Sharawey74/PhishSniffer/issues)
-
-
-### 🏫 Academic Affiliation
-**Arab Academy for Science, Technology and Maritime Transport (AASTMT)**  
-Computer Science
-[Smart Village, Cairo, Egypt]
-
----
 
 *Last Updated: August 2025*  
 *Version: 2.0.0*
